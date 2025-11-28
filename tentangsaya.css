@@ -1,0 +1,535 @@
+
+.header {
+    width: 100%;
+    height: 180px;
+    position: fixed;    
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+
+.navbar {
+    width: 100%;
+    background-color: #0a5e9d;
+    z-index: 20;
+    position: relative; 
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.3);
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background-color: #0276bc;
+    position: sticky;         
+    top: 180px;                   
+    z-index: 20;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+}
+
+ul li {
+    position: relative;
+    margin: 0 10px;
+}
+
+
+h2[id] {
+    scroll-margin-top: 250px;  
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body, h2, h4, h5, h6, p, li, a, span, div {
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content {
+    z-index: 20;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    z-index: 10;
+}
+
+ul {
+    margin: 180px 0 0 0; 
+}
+
+
+li {
+    position: relative;
+}
+
+li a, .dropbtn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-family: "Bungee Spice", cursive;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 16px 24px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+li a.dropbtn:hover {
+    background: linear-gradient(270deg, #43a047, #aeea00, #66bb6a);
+    background-size: 400% 400%;
+    animation: navGreenMove 3s ease infinite;
+    transform: scale(1.05);
+}
+
+@keyframes navGreenMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #51c9c3; 
+    min-width: 250px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.4);
+    border-radius: 4px;
+    z-index: 20;
+}
+
+.dropdown-content a {
+    padding: 12px 16px;
+    font-family: "Bungee Spice", cursive;
+    display: block;
+    text-align: left;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.dropdown-content a:hover {
+    background-color: #e4a663; 
+    padding-left: 22px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+ul > li > a:not(.dropbtn) {
+    color: #ffd54f;
+    font-family: "Bungee Spice", cursive;
+    transition: 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+ul > li > a:not(.dropbtn):hover {
+    color: white;
+    background: linear-gradient(270deg, #ff9a00, #ff6b6b, #ff9a00);
+    background-size: 500% 500%;
+    animation: gradMove 3s ease infinite;
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.8);
+    transform: scale(1.08);
+}
+
+@keyframes gradMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+li a:active {
+    animation: ripple 0.4s linear;
+}
+
+@keyframes ripple {
+    0% { transform: scale(0.8); }
+    100% { transform: scale(1.05); }
+}
+
+body {
+    font-family: "Bungee Spice", cursive;
+    background-color: #e3f2fd;
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes glowMove {
+    0% { text-shadow: 0 0 5px #fff, 0 0 10px #ffd54f; }
+    50% { text-shadow: 0 0 15px #ff8800, 0 0 30px #ff6a00; }
+    100% { text-shadow: 0 0 5px #fff, 0 0 10px #ffd54f; }
+}
+
+
+.footer-fixed {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+.footer-fixed img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* =========================================
+   BASE STYLING & FONT (dari index/global)
+   ========================================= */
+body {
+    font-family: "Be Vietnam Pro", sans-serif;
+    background-color: #e3f2fd; /* Warna latar belakang biru muda */
+    margin: 0;
+    padding: 0;
+}
+
+/* Mengatur scroll-margin untuk anchoring setelah fixed header/navbar */
+h2[id], h3[id] {
+    scroll-margin-top: 250px; 
+}
+
+/* =========================================
+   WRAPPER & TITLE
+   ========================================= */
+.content-wrapper {
+    /* Margin atas disesuaikan dengan tinggi header (180px) + navbar (sekitar 60px) + buffer (60px) */
+    margin: 30px 30px 100px auto; 
+    width: 90%;
+    max-width: 1100px; /* Batasan lebar agar tidak terlalu melebar */
+    padding: 40px; /* Padding di dalam wrapper */
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.main-title {
+    text-align: center;
+    font-size: 40px;
+    color: #0276bc; /* Warna primer SDG Blue */
+    margin-bottom: 50px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #bbdefb;
+    text-shadow: 1px 1px #bbdefb;
+}
+
+/* BAGIAN 1: PROFIL DIRI (Teks vs. Gambar) */
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 30px; /* Tambah padding agar efek bayangan tidak terpotong */
+    margin-bottom: 40px;
+    border-bottom: 3px solid #e3f2fd;
+    /* Tambahkan transisi untuk efek hover yang halus */
+    transition: all 0.4s ease-in-out;
+    border-radius: 12px; /* Tambahkan radius agar bayangan terlihat */
+}
+
+.profile-container:hover {
+    background-color: #f8fbff; /* Sedikit perubahan warna latar */
+    box-shadow: 0 10px 30px rgba(2, 118, 188, 0.15); /* Bayangan dengan warna biru SDG */
+    transform: translateY(-5px); /* Geser sedikit ke atas */
+}
+
+/* Foto Profil dengan Efek Hover */
+.profile-photo {
+    flex-shrink: 0;
+    width: 250px;
+    height: 270px;
+    border-radius: 50%; /* Dibuat bulat agar lebih menarik */
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    border: 6px solid #43a047; /* Border tebal warna hijau */
+    transition: all 0.4s ease;
+}
+
+.profile-photo:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    transform: scale(1.02);
+    border-color: #0276bc; /* Berubah warna saat hover */
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: opacity 0.4s ease; 
+}
+
+.profile-photo .img-normal { opacity: 1; }
+.profile-photo .img-hover { opacity: 0; }
+
+.profile-photo:hover .img-normal { opacity: 0; }
+.profile-photo:hover .img-hover { opacity: 1; }
+
+.photo-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 50%;
+    transform: translateX(50%);
+    background-color: #0276bc;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    z-index: 5;
+    white-space: nowrap;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* BAGIAN 2: TUJUAN WEBSITE (SIMPLE TEXTBOX) */
+.purpose-section-simple {
+    padding: 30px 40px;
+    margin: 60px 0 40px 0;
+    background-color: #f1f8ff; 
+    border: 3px solid #bbdefb;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    /* Tambahkan transisi */
+    transition: all 0.3s ease;
+}
+
+.purpose-section-simple:hover {
+    border-color: #0276bc; /* Border berubah menjadi warna SDG Blue */
+    box-shadow: 0 0 25px rgba(2, 118, 188, 0.4); /* Efek glow biru */
+    background-color: #e6f2ff; /* Latar belakang sedikit lebih terang */
+}
+
+
+.simple-purpose-title {
+    font-size: 28px;
+    color: #0d47a1;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 700;
+    border-bottom: 1px dashed #bbdefb;
+    padding-bottom: 10px;
+    text-align: center;
+    /* Tambahkan transisi */
+    transition: text-shadow 0.3s ease;
+}
+
+.purpose-section-simple:hover .simple-purpose-title {
+    /* Target saat KOTAK tujuan di-hover */
+    text-shadow: 1px 1px 5px #c1fdff; /* Efek bayangan hijau lembut */
+    color: #0276bc;
+}
+
+/* Deskripsi Diri */
+.profile-bio {
+    flex-grow: 1;
+    padding-right: 20px; /* Padding di kanan agar teks tidak terlalu mepet ke tepi wrapper */
+}
+
+.bio-name {
+    font-size: 36px;
+    color: #0276bc;
+    margin-bottom: 5px;
+    font-family: "Bungee Spice", cursive;
+}
+
+.bio-role {
+    font-size: 18px;
+    color: #43a047; 
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.separator-line {
+    width: 100px;
+    height: 4px;
+    background-color: #ff9a00; /* Warna Oranye */
+    margin-bottom: 25px;
+    border-radius: 2px;
+}
+
+.profile-bio p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+    font-size: 16px;
+    text-align: justify;
+}
+
+.social-links a {
+    display: inline-flex; /* Agar ikon dan teks sejajar */
+    align-items: center;
+    gap: 8px;
+    color: #0276bc;
+    font-size: 16px;
+    text-decoration: none;
+    margin-right: 25px;
+    transition: color 0.3s ease, transform 0.3s ease;
+    font-weight: 600;
+    padding: 5px 0;
+}
+
+.social-links a:hover {
+    color: #43a047;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   BAGIAN 2: TUJUAN WEBSITE (SIMPLE TEXTBOX)
+   ========================================= */
+.purpose-section-simple {
+    padding: 30px 40px;
+    margin: 60px 0 40px 0; /* Margin atas dan bawah agar ada jarak dari elemen lain */
+    background-color: #f1f8ff; 
+    border: 3px solid #bbdefb;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.simple-purpose-title {
+    font-size: 28px;
+    color: #0d47a1;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 700;
+    border-bottom: 1px dashed #bbdefb;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.purpose-section-simple p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.7;
+    text-align: justify;
+    padding: 0 10px; /* Padding di dalam textbox agar teks tidak mepet ujung */
+}
+
+/* Call to Action */
+/* Call to Action */
+.call-to-action {
+    text-align: center;
+    margin: 50px auto 20px auto;
+    padding: 25px;
+    font-size: 20px;
+    font-style: italic;
+    color: #0d47a1;
+    border: 2px solid #a6d4ff;
+    border-radius: 8px;
+    background-color: #d8eaff;
+    width: 90%;
+    max-width: 800px;
+    /* Tambahkan transisi */
+    transition: all 0.3s ease;
+}
+
+.call-to-action:hover {
+    background-color: #fffae6; /* Berubah menjadi warna krem/kuning lembut */
+    color: #0276bc; /* Teks berubah biru tua */
+    border-color: #ff9a00; /* Border berubah oranye */
+    box-shadow: 0 8px 20px rgba(255, 154, 0, 0.3); /* Bayangan oranye */
+    transform: scale(1.01); /* Membesar sedikit */
+}
+@media (max-width: 900px) {
+    .content-wrapper {
+        width: 95%;
+        margin-top: 250px; 
+        padding: 20px 15px; /* Kurangi padding di mobile */
+    }
+    
+    .main-title {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .profile-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .profile-photo {
+        width: 180px;
+        height: 200px;
+        border-radius: 12px; /* Ganti dari bulat menjadi kotak agar lebih stabil di mobile */
+    }
+    
+    .profile-bio {
+        padding-right: 0;
+    }
+    
+    .bio-name {
+        font-size: 28px;
+        margin-top: 20px;
+    }
+
+    .separator-line {
+        margin: 15px auto;
+    }
+    
+    .social-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+    
+    .social-links a {
+        margin-right: 0;
+    }
+
+    .purpose-section-simple {
+        padding: 20px;
+        margin: 40px 0;
+    }
+    
+    .simple-purpose-title {
+        font-size: 22px;
+    }
+    
+    .purpose-section-simple p {
+        padding: 0; /* Hapus padding agar teks maksimal */
+        font-size: 15px;
+    }
+    
+    .call-to-action {
+        font-size: 16px;
+        width: 100%;
+        padding: 20px;
+    }
+}

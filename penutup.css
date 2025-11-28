@@ -1,0 +1,371 @@
+
+.header {
+    width: 100%;
+    height: 180px;
+    position: fixed;    
+    top: 0;
+    left: 0;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.content-wrapper {
+    margin: 30px 30px 100px auto; 
+}
+
+.navbar {
+    width: 100%;
+    background-color: #0a5e9d;
+    z-index: 20;
+    position: relative; 
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.3);
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background-color: #0276bc;
+    position: sticky;         
+    top: 180px;                   
+    z-index: 20;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.3);
+}
+
+ul li {
+    position: relative;
+    margin: 0 10px;
+}
+
+
+h2[id] {
+    scroll-margin-top: 250px;  
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body, h2, h4, h5, h6, p, li, a, span, div {
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content {
+    z-index: 20;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    z-index: 10;
+}
+
+ul {
+    margin: 180px 0 0 0; 
+}
+
+
+li {
+    position: relative;
+}
+
+li a, .dropbtn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-family: "Bungee Spice", cursive;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 16px 24px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+li a.dropbtn:hover {
+    background: linear-gradient(270deg, #43a047, #aeea00, #66bb6a);
+    background-size: 400% 400%;
+    animation: navGreenMove 3s ease infinite;
+    transform: scale(1.05);
+}
+
+@keyframes navGreenMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #51c9c3; 
+    min-width: 250px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.4);
+    border-radius: 4px;
+    z-index: 20;
+}
+
+.dropdown-content a {
+    padding: 12px 16px;
+    font-family: "Bungee Spice", cursive;
+    display: block;
+    text-align: left;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.dropdown-content a:hover {
+    background-color: #e4a663; 
+    padding-left: 22px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+ul > li > a:not(.dropbtn) {
+    color: #ffd54f;
+    font-family: "Bungee Spice", cursive;
+    transition: 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+ul > li > a:not(.dropbtn):hover {
+    color: white;
+    background: linear-gradient(270deg, #ff9a00, #ff6b6b, #ff9a00);
+    background-size: 500% 500%;
+    animation: gradMove 3s ease infinite;
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.8);
+    transform: scale(1.08);
+}
+
+@keyframes gradMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+li a:active {
+    animation: ripple 0.4s linear;
+}
+
+@keyframes ripple {
+    0% { transform: scale(0.8); }
+    100% { transform: scale(1.05); }
+}
+
+body {
+    font-family: "Bungee Spice", cursive;
+    background-color: #e3f2fd;
+    margin: 0;
+    padding: 0;
+}
+
+@keyframes glowMove {
+    0% { text-shadow: 0 0 5px #fff, 0 0 10px #ffd54f; }
+    50% { text-shadow: 0 0 15px #ff8800, 0 0 30px #ff6a00; }
+    100% { text-shadow: 0 0 5px #fff, 0 0 10px #ffd54f; }
+}
+
+
+
+* {
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+
+
+.section-penutup {
+    padding: 40px 60px;
+    margin-top: 0;
+    margin-bottom: 70px;
+    position: relative;
+}
+
+
+.penutup-title {
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    
+    color: #3a2b20; 
+    margin-bottom: 30px;
+    
+    
+    transform: skew(-4deg); 
+    margin-left: 15px;
+    display: inline-block;
+    padding: 5px 15px 5px 5px;
+    background: linear-gradient(90deg, #4fc3f7 0%, rgba(255,255,255,0) 100%);
+}
+
+.penutup-title::after {
+    content: none; 
+}
+
+
+.penutup-box {
+  
+    background: #ffffff; 
+    border: none;
+    border-radius: 10px; 
+    
+    padding: 40px; 
+    
+    
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #3a2b20; 
+    text-align: justify;
+    
+    margin-bottom: 80px; 
+    position: relative;
+    overflow: hidden;
+    
+    box-shadow: 
+        15px 15px 0px 0px #4fc3f7, 
+        30px 30px 0px 0px #0276bc; 
+    
+    transition: all 0.5s ease-out;
+}
+
+
+.penutup-box::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+ 
+    border-width: 0 45px 45px 0; 
+    border-color: #3a2b20 #3a2b20 transparent transparent; 
+    border-top-right-radius: 10px; 
+    box-shadow: -3px 3px 5px rgba(0, 0, 0, 0.2); 
+    z-index: 1;
+}
+
+.penutup-box::before {
+    content: none;
+}
+
+
+.penutup-box p {
+    
+    margin: 0;
+    word-wrap: break-word;
+    
+ 
+    text-indent: -1.5em; 
+    padding-left: 1.5em; 
+}
+
+
+.penutup-box p + p {
+    margin-top: 15px; 
+}
+
+
+.penutup-box p a {
+    color: inherit; 
+    text-decoration: none; 
+    font-weight: 600; 
+    transition: color 0.3s;
+}
+
+.penutup-box p a:hover {
+    color: #0276bc; 
+    text-decoration: underline;
+}
+
+
+.penutup-box:hover {
+  
+    transform: translateY(-5px) scale(1.01); 
+    
+   
+    box-shadow: 
+        20px 20px 0px 0px #0276bc, 
+        40px 40px 0px 0px #3a2b20; 
+}
+
+.footer-fixed {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;        
+}
+
+.footer-fixed img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+.main-footer {
+    width: 100%;
+    
+    background-color: #0276bc; 
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.main-footer p {
+
+    margin: 0;
+    
+
+    font-family: "Jersey 25", sans-serif; 
+    font-size: 24px;
+    color: #ffeb3b;
+    
+    text-shadow: 
+        1px 1px 0px #0a5e9d, 
+        0 0 10px #ffeb3b, 
+        0 0 20px rgba(255, 255, 0, 0.5); 
+    
+   
+    transition: all 0.4s ease;
+}
+
+.main-footer p:hover {
+    color: white;
+    text-shadow: 
+        1px 1px 0px #0a5e9d,
+        0 0 20px #ffffff,
+        0 0 30px rgba(255, 255, 255, 0.8);
+    transform: scale(1.05); 
+}

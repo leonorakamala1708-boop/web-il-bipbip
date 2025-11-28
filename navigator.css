@@ -1,0 +1,39 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    background-color: cornflowerblue;
+    width: 200px;
+    border: 2px solid blueviolet;
+    position:fixed;
+    height: 100%
+}
+
+li a{
+    display: block;
+    color: black;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-bottom: 1px solid maroon;
+}
+
+li a:hover{
+    background-color: azure;
+    color: chocolate;
+}
+
+li a.active{
+    background-color: azure;
+    color: chocolate;
+}
+
+div{
+    margin-left: 200px;
+    padding: 1px 16px;
+    height: 1000px;
+}
